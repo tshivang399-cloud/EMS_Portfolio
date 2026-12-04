@@ -1,0 +1,87 @@
+.course-card {
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.course-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.card-title,
+.course-card h4 {
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.progress {
+  height: 20px;
+  border-radius: 10px;
+  background: #e9ecef;
+}
+
+.progress-bar {
+  font-weight: 600;
+  transition: width .4s ease;
+}
+
+.badge {
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+.modal-content {
+  border-radius: 15px;
+  border: none;
+}
+
+.modal-header {
+  background: #0d6efd;
+  color: white;
+}
+
+.modal-header .btn-close {
+  filter: invert(1);
+}
+
+.modal-body input,
+.modal-body select {
+  height: 45px;
+  border-radius: 8px;
+}
+
+.btn {
+  border-radius: 8px;
+}
+
+.btn-info {
+  color: white;
+}
+
+.container h2 {
+  font-weight: bold;
+}
+
+.form-control {
+  border-radius: 8px;
+}
+
+@media (max-width:768px){
+
+.course-card{
+margin-bottom:20px;
+}
+
+.d-flex.justify-content-between{
+flex-direction:column;
+gap:15px;
+align-items:stretch !important;
+}
+
+.d-flex.justify-content-between button{
+width:100%;
+}
+
+}

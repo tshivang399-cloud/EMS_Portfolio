@@ -1,0 +1,38 @@
+.developer-page{
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+.developer-card{
+  border-radius: 15px;
+}
+.developer-img{
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #0d6efd;
+}
+.card{
+  border-radius: 15px;
+}
+.card-header{
+  border-radius: 15px 15px 0 0 !important;
+}
+.stat-card{
+  transition: 0.3s;
+}
+.stat-card:hover{
+  transform: translateY(-5px);
+}
+.progress{
+  height: 22px;
+  border-radius: 10px;
+}
+.progress-bar{
+  font-weight: 600;
+}
+.table th{
+  text-align: center;
+}
+.table td{
+  vertical-align: middle;
+}

@@ -1,0 +1,36 @@
+.exam-container{
+  padding: 20px;
+}
+.card{
+  border-radius: 12px;
+}
+.card-header{
+  border-radius: 12px 12px 0 0 !important;
+}
+.table th{
+  font-weight: 600;
+}
+.table tbody tr:hover{
+  background-color: #f8f9fa;
+  transition: 0.3s;
+}
+.badge{
+  padding: 8px 12px;
+  font-size: 12px;
+}
+.btn{
+  border-radius: 6px;
+}
+.form-control{
+  border-radius: 8px;
+}
+@media (max-width:768px) {
+  .exam-container{
+    padding: 10px;
+  }
+  .card-header{
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}

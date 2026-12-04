@@ -1,0 +1,13 @@
+.container {
+    max-width: 900px;
+}
+.table {
+    background: #fff;
+}
+.modal-content {
+    border-radius: 10px;
+}
+.modal-header {
+    color: white;
+    background-color: #0d6efd;
+}

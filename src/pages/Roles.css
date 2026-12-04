@@ -1,0 +1,33 @@
+.roles-container {
+    padding: 20px;
+}
+.card-header {
+    font-size: 18px;
+    font-weight: 600;
+}
+.card-body {
+    padding: 25px;
+}
+.form-control {
+    height: 45px;
+}
+.btn {
+    min-width: 80px;
+}
+.table {
+    background: #fff;
+}
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+}
+.modal-content {
+    border-radius: 10px;
+}
+.table td,
+.table th {
+    vertical-align: middle;
+}
+h3 {
+    font-weight: 600;
+}

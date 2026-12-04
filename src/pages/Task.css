@@ -1,0 +1,75 @@
+.task-container {
+  background: #f4f7fc;
+  min-height: 100vh;
+  padding: 30px;
+}
+.task-header {
+  margin-bottom: 25px;
+}
+.task-header h2 {
+  font-weight: 700;
+  color: #1e293b;
+}
+.task-header p {
+  color: #64748b;
+}
+.task-form-card {
+  border: none;
+  border-radius: 15px;
+}
+.task-form-card .card-body {
+  padding: 25px;
+}
+.form-control,
+.form-select {
+  border-radius: 10px;
+  height: 45px;
+}
+.btn-task {
+  color: white;
+  border: none;
+  height: 45px;
+  border-radius: 10px;
+  font-weight: 600;
+  background: linear-gradient(135deg,#4f46e5,#2563eb);
+}
+.btn-task:hover{
+  color: white;
+  opacity: 0.9;
+}
+.table-header {
+  color: white;
+  background: #1e293b;
+}
+.table {
+  margin-bottom: 0;
+}
+.table thead th {
+  background: #f8fafc;
+  color: #334155;
+  font-weight: 600;
+}
+.table tbody tr:hover{
+  background: #f1f5f9;
+}
+.badge {
+  padding: 8px 12px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+.card{
+  border: none;
+  border-radius: 15px;
+}
+.btn-warning,
+.btn-danger{
+  border-radius: 8px;
+}
+@media (max-width:768px){
+  .task-container{
+    padding: 15px;
+  }
+  .task-header h2{
+    font-size: 24px;
+  }
+}
