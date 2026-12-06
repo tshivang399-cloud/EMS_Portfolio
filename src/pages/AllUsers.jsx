@@ -14,7 +14,7 @@ function AllUsers() {
   const fetchUsers = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:5000/api/users"
+        "https://ems-api-rgfn.onrender.com/api/users"
       );
 
       setUsers(response.data);
@@ -29,7 +29,7 @@ function AllUsers() {
     if (window.confirm("Are you sure you want to delete this user?")) {
       try {
         await axios.delete(
-          `http://localhost:5000/api/users/${id}`
+          `https://ems-api-rgfn.onrender.com/api/users/${id}`
         );
 
         setUsers(users.filter((user) => user._id !== id));

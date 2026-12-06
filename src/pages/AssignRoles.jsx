@@ -19,7 +19,7 @@ function AssignRoles() {
     const fetchUsers=async ()=>{
         try{
             const response=await axios.get(
-                "http://localhost:5000/api/users"
+                "https://ems-api-rgfn.onrender.com/api/users"
             );
             setUsers(response.data);
 
@@ -31,7 +31,7 @@ function AssignRoles() {
     const fetchRoles=async ()=>{
         try{
             const response=await axios.get(
-                 "http://localhost:5000/api/roles"
+                 "https://ems-api-rgfn.onrender.com/api/roles"
             );
             setRoles(response.data);
         }catch(error){
@@ -42,7 +42,7 @@ function AssignRoles() {
     const fetchAssignments=async ()=>{
         try{
         const response=await axios.get(
-            "http://localhost:5000/api/assignRoles"
+            "https://ems-api-rgfn.onrender.com/api/assignRoles"
         );
         setAssignments(response.data);
     }catch(error){
@@ -99,13 +99,13 @@ const handleSubmit=async (e)=>{
     try{
         if(isEdit){
             await axios.put(
-                `http://localhost:5000/api/assignRoles/${selectedRole._id}`,
+                `https://ems-api-rgfn.onrender.com/api/assignRoles/${selectedRole._id}`,
                 formData
             );
             alert("Role updated successfully");
         }else{
             await axios.post(
-                "http://localhost:5000/api/assignRoles",
+                "https://ems-api-rgfn.onrender.com/api/assignRoles",
                 formData
             );
             alert("Role Assigned Successfully");
