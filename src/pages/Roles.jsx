@@ -13,7 +13,7 @@ function Roles() {
 
   const fetchRoles=async ()=>{
        try{
-        const response=await axios.get("http://localhost:5000/api/roles");
+        const response=await axios.get("https://ems-api-rgfn.onrender.com/api/roles");
         setRoles(response.data);
        }catch(error){
         console.log(error)
@@ -38,13 +38,13 @@ function Roles() {
     try{
       if(isEdit){
         await axios.put(
-          `http://localhost:5000/api/roles/${editId}`,
+          `https://ems-api-rgfn.onrender.com/api/roles/${editId}`,
           {name: roleName}
         )
         alert("Role updated successfully");
       }else{
         await axios.post(
-           "http://localhost:5000/api/roles",
+           "https://ems-api-rgfn.onrender.com/api/roles",
            {name:roleName}
         )
         alert("Role updated successfully");
@@ -74,7 +74,7 @@ function Roles() {
   const handleDelete=async (id)=>{
     try{
       await axios.delete(
-         `http://localhost:5000/api/roles/${id}`
+         `https://ems-api-rgfn.onrender.com/api/roles/${id}`
       );
       fetchRoles();
 
