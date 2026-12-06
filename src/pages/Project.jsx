@@ -3,7 +3,7 @@ import axios from "axios";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./Project.css";
 
-const API = "http://localhost:5000/api/projects";
+const API = "https://ems-api-rgfn.onrender.com/api/projects";
 
 function Project() {
   const [projects, setProjects] = useState([]);

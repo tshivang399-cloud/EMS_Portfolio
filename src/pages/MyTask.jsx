@@ -5,7 +5,7 @@ import "./MyTask.css";
 
 const loggedInUser = JSON.parse(localStorage.getItem("user")) || {};
 
-const API = "http://localhost:5000/api/tasks";
+const API = "https://ems-api-rgfn.onrender.com/api/tasks";
 
 function MyTask() {
     
@@ -44,7 +44,7 @@ const fetchTasks = async () => {
 
 const fetchUsers = async () => {
   try {
-    const res = await axios.get("http://localhost:5000/api/users");
+    const res = await axios.get("https://ems-api-rgfn.onrender.com/api/users");
     setUsers(res.data);
   } catch (err) {
     console.log(err);

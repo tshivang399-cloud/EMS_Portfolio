@@ -4,7 +4,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "./Certification.css";
 import { jsPDF } from "jspdf";
 
-const API = "http://localhost:5000/api/certifications";
+const API = "https://ems-api-rgfn.onrender.com/api/certifications";
 
 const Certification = () => {
   const [certifications, setCertifications] = useState([]);
@@ -42,7 +42,7 @@ const receiverUsers = users.filter(
   const fetchUsers = async () => {
   try {
     const response = await axios.get(
-      "http://localhost:5000/api/users"
+      "https://ems-api-rgfn.onrender.com/api/users"
     );
 
     setUsers(response.data);

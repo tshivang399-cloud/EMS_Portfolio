@@ -11,7 +11,7 @@ function Intern() {
 
   const fetchIntern = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/intern");
+      const res = await axios.get("https://ems-api-rgfn.onrender.com/api/intern");
       setIntern(res.data);
     } catch (error) {
       console.log(error);

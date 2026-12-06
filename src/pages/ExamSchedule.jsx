@@ -3,7 +3,7 @@ import axios from "axios";
 import "./ExamSchedule.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 
-const API = "http://localhost:5000/api/exams";
+const API = "https://ems-api-rgfn.onrender.com/api/exams";
 
 function ExamSchedule() {
   const [exams, setExams] = useState([]);

@@ -21,7 +21,7 @@ function Developer() {
 
   const fetchDeveloper = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/developer");
+      const res = await axios.get("https://ems-api-rgfn.onrender.com/api/developer");
       setDeveloper(res.data);
     } catch (error) {
       console.log("Error fetching developer:", error);

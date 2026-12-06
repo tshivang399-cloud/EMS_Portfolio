@@ -24,7 +24,7 @@ const [loading, setLoading] = useState(true);
 
 const fetchTasks=async()=>{
 
-const res=await axios.get("http://localhost:5000/api/tasks");
+const res=await axios.get("https://ems-api-rgfn.onrender.com/api/tasks");
 
 setTasks(res.data);
 
@@ -33,7 +33,7 @@ setTasks(res.data);
 const fetchUsers = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:5000/api/users"
+        "https://ems-api-rgfn.onrender.com/api/users"
       );
 
       setUsers(response.data);
@@ -57,13 +57,13 @@ e.preventDefault();
 
 if(editId){
 
-await axios.put(`http://localhost:5000/api/tasks/${editId}`, formData);
+await axios.put(`https://ems-api-rgfn.onrender.com/api/tasks/${editId}`, formData);
 
 setEditId(null);
 
 }else{
 
-await axios.post("http://localhost:5000/api/tasks", formData);
+await axios.post("https://ems-api-rgfn.onrender.com/api/tasks", formData);
 
 }
 
@@ -82,7 +82,7 @@ dueDate:"",
 
   const deleteTask = async(id)=>{
 
-await axios.delete(`http://localhost:5000/api/tasks/${id}`);
+await axios.delete(`https://ems-api-rgfn.onrender.com/api/tasks/${id}`);
 
 fetchTasks();
 

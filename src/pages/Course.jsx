@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./Course.css";
 
-const API = "http://localhost:5000/api/courses";
+const API = "https://ems-api-rgfn.onrender.com/api/courses";
 
 const Course = () => {
   const [courses, setCourses] = useState([]);
@@ -54,7 +54,7 @@ const receiverUsers = users.filter(
   const fetchUsers = async () => {
   try {
     const response = await axios.get(
-      "http://localhost:5000/api/users"
+      "https://ems-api-rgfn.onrender.com/api/users"
     );
 
     setUsers(response.data);

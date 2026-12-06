@@ -27,7 +27,7 @@ function Register() {
       setLoading(true);
 
       const response = await axios.post(
-        "http://localhost:5000/api/users",
+        "https://ems-api-rgfn.onrender.com/api/users",
         formData
       );
 
