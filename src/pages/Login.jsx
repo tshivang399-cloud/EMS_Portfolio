@@ -3,7 +3,7 @@ import axios from "axios";
 import Swal from "sweetalert2";
 import "../Login.css";
 
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 
 
 
@@ -101,11 +101,13 @@ function Login() {
             </button>
 
             <div className="bottom-text">
-                <p>
-                    Don't have an account?
-                    <span>Register</span>
-                </p>
-            </div>
+    <p>
+        Don't have an account?{" "}
+        <Link to="/register" className="register-link">
+            Register
+        </Link>
+    </p>
+</div>
             
         </form>
 

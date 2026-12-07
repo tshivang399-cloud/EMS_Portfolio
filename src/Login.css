@@ -73,3 +73,16 @@
   font-weight: bold;
   cursor: pointer;
 }
+
+.register-link {
+    color: #3085d6;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.register-link:hover {
+    text-decoration: underline;
+    color: #1d5fa7;
+}
